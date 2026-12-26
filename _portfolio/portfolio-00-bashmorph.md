@@ -1,6 +1,6 @@
 ---
 title: "Morphological analyzer for the Bashkir language"
-excerpt: "dictionaries plus affix-chain analysis, no external dependencies. <br/><img src='https://nevmenandr.github.io/homepage/images/bashmorph.png'>"
+excerpt: "dictionaries plus affix-chain analysis, no external dependencies. <br/><img src='https://nevmenandr.github.io/homepage/images/bashmorph.jpg'>"
 collection: portfolio
 ---
 
